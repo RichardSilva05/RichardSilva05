@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, eu sou o Richard 👋
 
-<!--
-**RichardSilva05/RichardSilva05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor de software em formação, cursando Análise e Desenvolvimento de Sistemas no SENAI/SC, em Joinville. Venho do suporte e da infraestrutura de TI e busco estágio ou vaga júnior em desenvolvimento.
 
-Here are some ideas to get you started:
+## Projeto em destaque
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Sabino Gesso](https://sabinogessodecor.com.br/public/view/index.html):** site e sistema de orçamentos no ar, com painel administrativo e acesso separado por empresa. Feito com Node.js, Express, MySQL e JavaScript. O código é privado.
+
+## Tecnologias
+
+JavaScript · Node.js · Express · PHP · MySQL · HTML · CSS · Bootstrap · Git
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/richard-sabino-da-silva-6b815233a/)
