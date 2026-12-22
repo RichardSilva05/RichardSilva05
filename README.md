@@ -1,4 +1,4 @@
-# Olá.
+# Olá, Me chamo Richard.
 
 Desenvolvedor de software em formação, cursando Análise e Desenvolvimento de Sistemas no SENAI/SC, em Joinville. Venho do suporte e da infraestrutura de TI e busco estágio ou vaga júnior em desenvolvimento.
 
